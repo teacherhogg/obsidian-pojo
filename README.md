@@ -1,3 +1,8 @@
+> [!WARNING]
+> **DEPRECATED.** This repository is no longer maintained. It is a fork of
+> [Completr](https://github.com/tth05/obsidian-completr) that held the first POJO plugin for
+> Obsidian (on the `pojo` branch). It has been replaced by a new plugin, `obsidian-pojo2`.
+
 # Completr
 
 [![](https://img.shields.io/github/v/release/tth05/obsidian-completr?style=flat-square)](https://github.com/tth05/obsidian-completr/releases)
